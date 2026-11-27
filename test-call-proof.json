@@ -1,0 +1,11 @@
+{
+  "resource": "brief",
+  "priceUsd": 0.01,
+  "txHash": "0x3a4b8e1b71a3df02fab9ba8149a0428d9add06b44995bbe1b6eee8fdc06e117c",
+  "payer": "0x25f7b5812ff069c1D7b4682004a7A68964d8CD40",
+  "network": "eip155:8453",
+  "basescanUrl": "https://basescan.org/tx/0x3a4b8e1b71a3df02fab9ba8149a0428d9add06b44995bbe1b6eee8fdc06e117c",
+  "tool": "morning-brief",
+  "apiBase": "https://www.blockchainiq.co/api/x402/v1",
+  "timestamp": "2026-11-27T19:48:31.477Z"
+}
